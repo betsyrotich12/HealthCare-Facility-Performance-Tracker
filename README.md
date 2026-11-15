@@ -23,7 +23,11 @@ A regional health ministry overseeing public healthcare delivery across African 
 ---
 
 ## Visual Dashboard
-![Dashboard Overview](images/chart_screenshots.png)
+### Health Facility Performance Comparison (2023)
+![Facility Performance Comparison](<images/Health Facility Performance Comparison.png>)
+
+### Regional Service Coverage Trend (2018–2023)
+![Regional Coverage Trend](<images/Service Coverage trend by region.png>)
 
 ---
 
@@ -34,8 +38,8 @@ A regional health ministry overseeing public healthcare delivery across African 
 * **Resolution:** Filtered out null records and blank date periods, standardized reporting names, and logged every transformation in a dedicated `Cleaning_Log` tab.
 
 ### 2. What Story Does the Dashboard Tell That Raw Tables Do Not?
-* While raw score tables only display disconnected numbers, the visual charts instantly separate high performers from lagging facilities. The column comparison immediately spotlights the severe 24-point gap between top performers (Rwanda at 59) and critical laggards (Ethiopia at 33).
-
+* While raw score tables only display disconnected numbers, the visual charts instantly separate high performers from lagging facilities. The column comparison immediately spotlights the severe 41-point gap between the top performer (South Africa at 74) and critical laggards (Ethiopia at 33), making it instantly clear where intervention is most urgently needed.
+  
 ### 3. Ministry Presentation Lead (3 Sentences)
 > *"Over the last five years, average service coverage has steadily risen from 49.0 to 52.7 across our network, but significant regional disparity remains. While facilities in Rwanda and Kenya are thriving at scores near 60, critical intervention is required for Ethiopia (33) and Nigeria (47), which lag far behind. We recommend an immediate operational audit to direct targeted resources and staffing to these two priority facilities."*
 
